@@ -5,7 +5,7 @@
 <type>(<local>): <subject> <footer>
 ```
 
-### type
+## type
 커밋의 목적을 나타낸다. 타입은 아래와 같다.
 * Feat: 새로운 기능 추가
 * Update: 기능수정 (업그레이드)
@@ -22,11 +22,11 @@
 * !HOTFIX: 급하게 치명적인 버그를 고쳐야 하는 경우
 * !BREAKING CHANGE: 커다란 API 변경의 경우
 
-### local
+## local
 작업한 디렉토리명을 작성한다.
 
-### subject
+## subject
 커밋에 대한 간략한 설명을 작성한다.
 
-### footer
+## footer
 관련 이슈 번호를 작성한다.
