@@ -11,7 +11,7 @@
 ## 브랜치 protected
 
 ### all
-1. develop 브랜치에 직접 merge할 수 없다. pullrequest를 통해서만 브랜치를 merge할 수 있다.
+1. 직접 merge할 수 없다. pullrequest를 통해서만 브랜치를 merge할 수 있다.
 
 ### develop
 1. pullrequest 승인시 1명 이상의 reviewer가 필요하다.
